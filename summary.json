@@ -1,0 +1,86 @@
+{
+  "hierarchical": {
+    "2": {
+      "silhouette_score": 0.2670131771272231,
+      "homogeneity_score": 0.44409398327333754,
+      "completeness_score": 0.7744891259246284
+    },
+    "3": {
+      "silhouette_score": 0.2774439826952265,
+      "homogeneity_score": 0.790429271831654,
+      "completeness_score": 0.7825408201875712
+    },
+    "4": {
+      "silhouette_score": 0.225836659334758,
+      "homogeneity_score": 0.7904292718316542,
+      "completeness_score": 0.6490280091655801
+    },
+    "5": {
+      "silhouette_score": 0.18674235566758707,
+      "homogeneity_score": 0.8105885653356693,
+      "completeness_score": 0.5762468758857215
+    }
+  },
+  "dbscan": {
+    "eps=0.3_ms=3": {
+      "silhouette_score": null,
+      "homogeneity_score": 0.0,
+      "completeness_score": 1.0
+    },
+    "eps=0.3_ms=5": {
+      "silhouette_score": null,
+      "homogeneity_score": 0.0,
+      "completeness_score": 1.0
+    },
+    "eps=0.3_ms=8": {
+      "silhouette_score": null,
+      "homogeneity_score": 0.0,
+      "completeness_score": 1.0
+    },
+    "eps=0.5_ms=3": {
+      "silhouette_score": null,
+      "homogeneity_score": 0.0,
+      "completeness_score": 1.0
+    },
+    "eps=0.5_ms=5": {
+      "silhouette_score": null,
+      "homogeneity_score": 0.0,
+      "completeness_score": 1.0
+    },
+    "eps=0.5_ms=8": {
+      "silhouette_score": null,
+      "homogeneity_score": 0.0,
+      "completeness_score": 1.0
+    },
+    "eps=0.8_ms=3": {
+      "silhouette_score": null,
+      "homogeneity_score": 0.0,
+      "completeness_score": 1.0
+    },
+    "eps=0.8_ms=5": {
+      "silhouette_score": null,
+      "homogeneity_score": 0.0,
+      "completeness_score": 1.0
+    },
+    "eps=0.8_ms=8": {
+      "silhouette_score": null,
+      "homogeneity_score": 0.0,
+      "completeness_score": 1.0
+    },
+    "eps=1.0_ms=3": {
+      "silhouette_score": null,
+      "homogeneity_score": 0.0,
+      "completeness_score": 1.0
+    },
+    "eps=1.0_ms=5": {
+      "silhouette_score": null,
+      "homogeneity_score": 0.0,
+      "completeness_score": 1.0
+    },
+    "eps=1.0_ms=8": {
+      "silhouette_score": null,
+      "homogeneity_score": 0.0,
+      "completeness_score": 1.0
+    }
+  }
+}
